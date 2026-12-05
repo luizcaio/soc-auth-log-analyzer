@@ -1,0 +1,8 @@
+Dec 05 14:01:10 lab-hardening-ubuntu sshd[1021]: Failed password for invalid user admin from 185.220.101.42 port 51234 ssh2
+Dec 05 14:01:12 lab-hardening-ubuntu sshd[1021]: Failed password for invalid user admin from 185.220.101.42 port 51234 ssh2
+Dec 05 14:01:15 lab-hardening-ubuntu sshd[1023]: Failed password for invalid user root from 185.220.101.42 port 51238 ssh2
+Dec 05 14:01:18 lab-hardening-ubuntu sshd[1025]: Failed password for invalid user test from 185.220.101.42 port 51240 ssh2
+Dec 05 14:01:21 lab-hardening-ubuntu sshd[1027]: Failed password for invalid user ubuntu from 185.220.101.42 port 51245 ssh2
+Dec 05 14:05:40 lab-hardening-ubuntu sshd[1102]: Failed password for vboxuser from 45.33.32.156 port 44120 ssh2
+Dec 05 14:05:44 lab-hardening-ubuntu sshd[1102]: Failed password for vboxuser from 45.33.32.156 port 44120 ssh2
+Dec 05 14:10:02 lab-hardening-ubuntu sshd[1150]: Accepted password for vboxuser from 192.168.1.15 port 54321 ssh2
